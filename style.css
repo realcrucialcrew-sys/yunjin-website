@@ -413,30 +413,6 @@ p {
   gap: 28px;
 }
 
-.footer-intro {
-  display: flex;
-  align-items: flex-end;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-
-.mascot-sticker {
-  width: 78px;
-  height: auto;
-  display: block;
-  mix-blend-mode: multiply;
-  user-select: none;
-  transition: transform 0.25s ease;
-}
-
-.mascot-sticker.mascot-wide {
-  width: 108px;
-}
-
-.mascot-sticker:hover {
-  transform: translateY(-3px) rotate(-2deg);
-}
-
 .site-footer h2 {
   font-family: "Newsreader", Georgia, serif;
   font-size: 1.9rem;
